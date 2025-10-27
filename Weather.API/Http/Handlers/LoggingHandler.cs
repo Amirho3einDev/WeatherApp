@@ -40,11 +40,7 @@ namespace Weather.API.Http.Handlers
 					_logger.LogInformation("{RequestId} - Response Content: {ResponseContent}", requestId, responseContent);
 
 				}
-
-				if (response.StatusCode != HttpStatusCode.OK)
-				{
-					throw new HttpRequestException();
-				}
+				 
 				return response;
 			}
 			catch (Exception ex)
